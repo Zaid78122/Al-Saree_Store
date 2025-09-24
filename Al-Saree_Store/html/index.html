@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الرئيسية - متجر السريع</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container brand">
+    <img src="../images/logo.png" alt="logo">
+    <div>
+      <h1>متجر السريع <small style="display:block;font-size:12px;color:var(--muted)">Al-Saree Store</small></h1>
+      <nav class="navbar">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="about.html">عن المتجر</a>
+        <a href="contact.html">تواصل معنا</a>
+        <a href="login.html">تسجيل الدخول</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main class="container" role="main">
+
+<section class="hero">
+  <article class="card">
+    <h2>مرحبا بك في متجر السريع</h2>
+    <p>موقع لعرض وبيع السيارات - مشروع ويب تفاعلي يطبق متطلبات مادة الويب: HTML5, CSS, JavaScript.</p>
+    <div class="flex" style="margin-top:12px">
+      <a class="btn" href="products.html"><button>تصفح السيارات</button></a>
+      <a href="about.html"><button>عن المتجر</button></a>
+    </div>
+    <p style="margin-top:12px;color:var(--muted)">عرض خاص لمدة محدودة - العد التنازلي: <span id="countdown" class="countdown"></span></p>
+  </article>
+</section>
+
+<section>
+  <h3 style="color:#fff">أحدث المنتجات</h3>
+  <div class="products-grid">
+    <article class="product">
+      <img src="../images/logo.png" alt="car1">
+      <h3>تويوتا RAV4 2017</h3>
+      <p>مواصفات جيدة، حالة ممتازة، محرك اقتصادي.</p>
+      <div class="flex" style="margin-top:8px">
+        <div class="price">سعر: $15,000</div>
+        <button onclick="window.location='product-details.html'">تفاصيل</button>
+      </div>
+    </article>
+
+    <article class="product">
+      <img src="../images/logo.png" alt="car2">
+      <h3>تويوتا كامري 2015</h3>
+      <p>سيارة عائلية موثوقة ومريحة.</p>
+      <div class="flex" style="margin-top:8px">
+        <div class="price">سعر: $12,000</div>
+        <button onclick="window.location='product-details.html'">تفاصيل</button>
+      </div>
+    </article>
+
+    <article class="product">
+      <img src="../images/logo.png" alt="car3">
+      <h3>هيونداي أزيرا 2016</h3>
+      <p>نظيفة مع صيانة دورية.</p>
+      <div class="flex" style="margin-top:8px">
+        <div class="price">سعر: $10,500</div>
+        <button onclick="window.location='product-details.html'">تفاصيل</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+</main>
+<footer class="footer container">
+  <div class="footer">
+    <div class="flex">
+      <img src="../images/logo.png" style="height:44px;border-radius:6px">
+      <div>
+        <strong>متجر السريع</strong><br>
+        <small>جميع الحقوق محفوظة © 2025</small>
+      </div>
+    </div>
+    <div style="margin-top:12px;color:var(--muted)">
+      صمم بمواصفات مشروع الويب (HTML - CSS - JavaScript). متابعة كل 3 محاضرات.
+    </div>
+  </div>
+</footer>
+<script src="../js/app.js"></script>
+</body>
+</html>
